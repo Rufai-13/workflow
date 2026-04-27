@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" type="image/jpg" sizes="40x40" href="./logo.jpg">
+    <title>Verified | Jadaara Auth</title>
+</head>
+<body>
+ <div id="container">
+    <div id="verified-box">
+        <img src="logo.jpg" alt="jadaara-logo" class="logo">
+        <div class="success-icon">✓</div>
+        <h1>Verified!</h1>
+        <p>This Brand is verified.</p>
+    </div>
+    <!-- Loading overlay - initially visible -->
+    <div id="loading-overlay">
+        <div class="loading-spinner"></div>
+    </div>
+ </div>
+    <script>
+        // Immediately check verification when page loads
+        if (sessionStorage.getItem('verified') !== 'true') {
+            window.location.href = 'index.html';
+        } else {
+            // Hide loading after 500ms to ensure smooth transition
+            setTimeout(() => {
+                document.getElementById('loading-overlay').classList.add('loading-hidden');
+            }, 500);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" type="image/jpg" sizes="40x40" href="./logo.jpg">
+    <title>Jadaara Authentication</title>
+</head>
+<body>
+ <div id="container">
+    <div id="auth-box">
+        <img src="logo.jpg" alt="jadaara-logo" class="logo">
+        <h1>Jadaara Elite Verification</h1>
+        <form id="auth-form">
+            <div>
+                <label for="password">Password:</label>
+                <input type="password" id="password" placeholder="Enter password" required>
+                <span id="password-error" class="error"></span>
+            </div>
+            <button type="button" onclick="checkPassword()">Login</button>
+        </form>
+    </div>
+ </div>
+
+    <script>
+        function checkPassword() {
+            const password = document.getElementById('password').value;
+            const errorElement = document.getElementById('password-error');
+            
+            // Built-in password
+            const correctPassword = "ELITE03";
+            
+            if (password === correctPassword) {
+                // Store verification in sessionStorage
+                sessionStorage.setItem('verified', 'true');
+                // Redirect to verified page
+                window.location.href = 'verified.html';
+            } else {
+                errorElement.textContent = "Incorrect password. Please try again.";
+            }
+        }
+    </script>
+</body>
+</html>
