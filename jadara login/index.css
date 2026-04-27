@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Mirza:wght@400;500;600;700&display=swap');
+body {
+ font-family: mirza;
+ height: 100vh;
+ margin: 0;
+ padding: 0;
+ background-color: #edb84d;
+ color:#033026;
+}
+
+#container{
+ padding-top:10% ;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+}
+
+.logo {
+ width:50% ;
+
+ border-radius: 15px;
+}
+
+ #auth-box {
+ background-color: rgba(255, 255, 255, 0.205);
+ padding: 30px;
+ border-radius: 8px;
+ box-shadow: 0 4px 8px rgba(247, 245, 245, 0.37);
+ width: 300px;
+ text-align: center;
+}
+
+h1 {
+ margin-bottom: 20px;
+}
+
+input {
+ width: 100%;
+ background-color: #033026;
+ color:#edb84d;
+ padding: 10px;
+ margin: 10px 0;
+ border-radius: 4px;
+ box-sizing: border-box;
+        }
+
+button {
+ background-color: #033026;
+ color: #edb84d;
+ border: none;
+ padding: 10px 15px;
+ border-radius: 4px;
+ cursor: pointer;
+ width: 100%;
+ font-weight: bold;
+}
+
+button:hover {
+ background-color: #edb84d;
+ color:#033026;
+}
+
+.error {
+ color: red;
+ font-size: 14px;
+ margin-top: 5px;
+ display: block;
+}
+
+        
+ #verified-box {
+ background-color: rgba(255, 255, 255, 0.205);
+ padding: 30px;
+ border-radius: 8px;
+ box-shadow: 0 4px 8px rgba(247, 245, 245, 0.37);
+ width: 300px;
+ text-align: center;
+}
+       
+.success-icon {
+ font-size: 50px;
+ color: #033026;
+ margin-bottom: 20px;
+ }
+
+
+#loading-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(3, 48, 38, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    /* Remove this line if it exists: */
+    /* display: none; */
+}
+
+.loading-hidden {
+    display: none !important;
+}
+.loading-spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #edb84d;
+    border-radius: 50%;
+    border-top-color: transparent;
+    animation: spin 0.5s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
